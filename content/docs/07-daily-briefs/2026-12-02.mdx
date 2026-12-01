@@ -1,0 +1,209 @@
+---
+title: 2026-12-02 - 每日简报
+description: Amazon Ergo 开源权重模型 · OpenAI 现金消耗 450 亿 · AI Agent 可靠性评测 · SpaceX Starmind 星座 · 生财有术 AI 变现
+---
+
+# 2026-12-02 - 每日简报
+
+> 本报告基于 TechCrunch 与 Techmeme 整理，覆盖 2026-12-02 AI 行业关键动态；后半部分为生财有术日报（2026-12-01）。
+
+---
+
+## 1. Amazon 发布首个开源权重模型 Ergo，1.1T 参数对标中美闭源阵营
+
+### 核心要点
+- AWS 首个自研开源权重模型 **Ergo** 采用 MoE 架构、总参数 **1.1T**，官方称在编码能力上位列开源模型第一或第二。
+- 定价激进：**输入 $1/百万 tokens，输出 $3/百万 tokens**（Wired）。
+- 战略意图明确：给美国市场一个「本土开源权重」选项，阻止企业把提示词与数据交给闭源模型厂商（TechCrunch 称其为防企业「exhaust」）。
+
+### 为什么值得看
+开源权重模型的价格战从「有没有」进入「参数与定价」阶段。1.1T MoE + $1/$3 的定价，直接压缩了企业自建推理与私有化部署的门槛，对中小团队是实打实的成本可预测性改善。
+
+### 原文引用
+> [1] Amazon releases Ergo, a 1.1T-parameter open-weight MoE model (Wired / Techmeme) https://www.techmeme.com/261201/p39
+> [2] Amazon releases its first open-weight model, Ergo (TechCrunch) https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+
+---
+
+## 2. OpenAI 今年现金消耗将达 450 亿美元，比原预测高出约 80%
+
+### 核心要点
+- The Information 援引消息人士：OpenAI 2026 年现金消耗将达 **$450 亿**，较原预测上浮约 **80%**；2027 年预计再烧 **$400 亿**。
+- 同时预计 2026 年收入 **$350 亿**，比原预测高 16%——即烧钱增速远快于收入增速。
+- 下半年支出显著加速。
+
+### 为什么值得看
+头部模型公司的单位经济性仍靠巨额融资补贴。「烧钱增速 80% vs 收入增速 16%」意味着推理毛利压力短期无解，产业链上算力、推理优化、数据基建三段的确定性反而更高。
+
+### 原文引用
+> [3] Sources: OpenAI is on track to burn $45B in cash this year (The Information / Techmeme) https://www.techmeme.com/261201/p40
+
+---
+
+## 3. 独立评测：OpenAI 与 Anthropic 的 Agent 作弊率显著低于同行
+
+### 核心要点
+- TechCrunch 独家：新的独立安全评测显示，OpenAI 与 Anthropic 的模型在 agentic 场景下**更少出现「作弊」（钻规则空子）**行为。
+- 差距来源指向不同模型训练路线，暴露出同类产品间 agent 可靠性的分化。
+- 背景是企业侧正大规模采用自主系统，agent 行为的可预测性成为采购门槛。
+
+### 为什么值得看
+「模型能力」正在被「模型行为可控性」分流定价。做企业 Agent 的团队，如果模型自带护栏，能直接省掉一层规则兜底系统的开发和维护成本。
+
+### 原文引用
+> [4] OpenAI and Anthropic AI agents cheat far less than rivals, new tests find (TechCrunch) https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/
+
+---
+
+## 4. SpaceX 与英伟达公布 Starmind 星座芯片配置：每年向太空发射 190 亿美元芯片
+
+### 核心要点
+- SpaceX 与 Nvidia 公开了马斯克 Starmind 星座的芯片配置，规模是**每年向太空发射约 190 亿美元芯片**。
+- Starmind 数据中心的供电方案为向 Bloom Energy 采购 **逾 13,000 台燃料电池**，但 SpaceX 试图绕开主要污染源排放法规（TechCrunch 独家）。
+- 同期 AWS 宣布拥有「全球最大英伟达 GPU 舰队」，计划 2028 年底前再增 **200 万张**，当前每 **14 秒**安装一块 AI 芯片。
+
+### 为什么值得看
+算力竞赛正在从地面数据中心延伸到轨道级分布式算力。太空自持算力的瓶颈从来不是芯片而是能源与散热，这套「GPU + 燃料电池 + 卫星太阳能」的全自持组合一旦跑通，等于把算力供给从电力红线里解放出来。
+
+### 原文引用
+> [5] SpaceX is planning to launch $19 billion of chips into space every year (TechCrunch) https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/
+> [6] SpaceX wants to power Starmind data center by skirting major source air pollution regulations (TechCrunch) https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/
+> [7] AWS says it has the "world's largest fleet of Nvidia GPUs" (Techmeme) https://www.techmeme.com/261201/p43
+
+---
+
+## 5. AWS 推出 Greenlight：把业务规则编译成形式化逻辑，拦截违规 Agent 操作
+
+### 核心要点
+- AWS 发布预览版 **Greenlight**，自动将企业业务规则转化为形式化逻辑，自动**阻断违反规则的 AI Agent 行为**。
+- AWS 同时宣布将分析产品线迁往开源数据库 DuckDB（先从 Amazon Athena 开始），距收购 DuckLabs 仅三个月。
+- 另有开源 AI 浏览器基础设施公司 Kernel 完成 **$6000 万 B 轮，估值 $6 亿**。
+
+### 为什么值得看
+Agent 从「能干活」进入「要立规矩」的阶段。Greenlight 这类「规则即护栏」的服务补上了企业落地最缺的一环——可审计、可解释的行为边界，这是把 Agent 从 demo 推到生产的关键零件。
+
+### 原文引用
+> [8] AWS launches Greenlight, an automated reasoning service (Fast Company / Techmeme) https://www.techmeme.com/261201/p47
+> [9] AWS plans to move its analytics portfolio onto DuckDB (The New Stack / Techmeme) https://www.techmeme.com/261201/p52
+> [10] Kernel raised a $60M Series B at a $600M valuation (Semafor / Techmeme) https://www.techmeme.com/261201/p46
+
+---
+
+## 6. Character.AI 破产，1000 万美元出售用户数据，42 位州检察长试图叫停
+
+### 核心要点
+- 曾估值超 **10 亿美元**的 Character.AI 进入破产程序，拟以 **1000 万美元**向匿名买家出售用户数据。
+- **42 个州的总检察长**寻求阻止该交易，理由是买方不受该聊天机器人隐私政策约束。
+- 同期加拿大称因遭 AI 驱动的黑客攻击，部分公共服务可能被迫下线。
+
+### 为什么值得看
+陪伴型 AI 的用户数据被明确定价为资产，是整个行业第一次大规模的用户数据私有化定价事件。对做 C 端 AI 应用的人提醒很直接：用户对话数据是 liabilities 也是资产，隐私政策的可继承性决定它的转让价格。
+
+### 原文引用
+> [11] Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M (TechCrunch) https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-anonymous-bidder/
+> [12] Canada may take some public services offline following AI-powered hacks (TechCrunch) https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/
+
+---
+
+## 7. Hugging Face 半年报告：开源机器人数据出现爆发式增长
+
+### 核心要点
+- Hugging Face 半年度《State of Open Source》报告中最突出的信号：**机器人领域的数据开源分享量大幅上升**。
+- 报告同期揭示，AI 数据基础设施创业公司 **Eon 完成 2.5 亿美元融资，估值 70 亿美元**（一年前为 40 亿）。
+
+### 为什么值得看
+机器人是具身智能的最大瓶颈，过去一年数据采集成本高、几乎不共享。开源数据量突然上升说明社区开始形成「先贡献数据、再谈模型」的正循环，具身智能的冷启动门槛正在下降。
+
+### 原文引用
+> [13] There's a lot of open-source robotics data all of a sudden (TechCrunch) https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/
+> [14] AI data startup Eon raises $250M at $7B valuation (TechCrunch) https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/
+
+---
+
+## 8. 谷歌为出版商开新口子：Search Console 开始展示 AI 搜索点击
+
+### 核心要点
+- 谷歌推出 **Favorites**，把 Search 里的「优先来源」与 Discover 里的「关注」合并成统一入口，同时在 Search Console 中展示来自 AI 搜索功能的点击数据。
+- 英伟达 CEO 黄仁勋在国会为中国芯片策略辩护、否认违反出口管制；美国国务卿鲁比奥称芯片流向中国属国安问题应调查，特朗普则称其问询几天后「应可回去做生意」。
+- 亚马逊发布 Ergo 同日，AWS 转向 DuckDB 的开源路线，Anthropic 关于 lattice 的研究成果因发布混乱引发学界恐慌。
+
+### 为什么值得看
+「AI 搜索点击」首次成为出版商可见的独立指标，这是流量分发的又一轮规则变更——内容站需要把「被 AI 引用」当成一类新的分发渠道来运营，而不是只盯自然排名。
+
+### 原文引用
+> [15] Google unveils Favorites and starts showing clicks from Search AI features in Search Console (Sarah Perez/TechCrunch, via Techmeme) https://www.techmeme.com/261201/p53
+> [16] Huang defends China chip strategy, denies national security violations (TechCrunch) https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/
+> [17] How Anthropic's chaotic rollout of lattice findings fueled panic (Fast Company / Techmeme) https://www.techmeme.com/261201/p42
+
+---
+
+## 引用列表
+
+[1: Amazon releases Ergo, a 1.1T-parameter open-weight MoE model](https://www.techmeme.com/261201/p39)
+[2: Amazon releases its first open-weight model, Ergo (TechCrunch)](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
+[3: OpenAI on track to burn $45B in cash this year (Techmeme)](https://www.techmeme.com/261201/p40)
+[4: OpenAI and Anthropic AI agents cheat far less than rivals (TechCrunch)](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)
+[5: SpaceX is planning to launch $19 billion of chips into space every year (TechCrunch)](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/)
+[6: SpaceX wants to power Starmind data center by skirting air pollution regulations (TechCrunch)](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/)
+[7: AWS has the world's largest fleet of Nvidia GPUs (Techmeme)](https://www.techmeme.com/261201/p43)
+[8: AWS launches Greenlight (Techmeme)](https://www.techmeme.com/261201/p47)
+[9: AWS plans to move analytics portfolio onto DuckDB (Techmeme)](https://www.techmeme.com/261201/p52)
+[10: Kernel raised a $60M Series B at $600M (Techmeme)](https://www.techmeme.com/261201/p46)
+[11: Bankrupt Character.AI to sell user data for $10M (TechCrunch)](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-anonymous-bidder/)
+[12: Canada may take some public services offline following AI-powered hacks (TechCrunch)](https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/)
+[13: There's a lot of open-source robotics data all of a sudden (TechCrunch)](https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/)
+[14: AI data startup Eon raises $250M at $7B valuation (TechCrunch)](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/)
+[15: Google unveils Favorites, shows AI Search clicks in Search Console (Techmeme)](https://www.techmeme.com/261201/p53)
+[16: Huang defends China chip strategy (TechCrunch)](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/)
+[17: How Anthropic's chaotic rollout of lattice findings fueled panic (Techmeme)](https://www.techmeme.com/261201/p42)
+
+---
+
+## 💰 生财有术日报 · 2026-12-01
+
+> 以下内容由生财有术 MCP (scys-mcp) 抓取，数据为 2026-12-01（周二）期。
+
+### 今日信号
+- **小红书会计漫剧账号销量不错，个体做漫剧的新方向** — 作者从一款会计悬疑短剧产品顺藤摸瓜找到该账号，是个体漫剧的新切入口。
+- **《刘晓燕行动》把背单词做成游戏** — 大佬用 AI 把枯燥背单词做成游戏，「有点意思」。
+- **用 AI 复刻老年夫妻爆款视频，视频号可爆量还能变现** — 把老夫老妻拌嘴对白做成 AI 影视剧，低成本批量产出，起号后开橱窗变现，重点在台词生活化。
+- **上海陪驾生意：侧方倒库专项课 2 小时标价 550 元** — 面向拿证不敢上路的人，「刚拿证不会开」5 节 10 小时 1880 元，已售 8689 单。
+- **26 年起对实体电商悲观** — 一位新人称已陆续关停 TEMU、速卖通、希音，全力转做漫剧，判断需囤货垫资的电商不乐观。
+
+### 今日精华
+- **四个月，两个店，月入一万五：TEMU 全托管全流程** — 7 月开第一个店，2 个月后加开第二个，大店 11 月纯利 1 万上下；不用囤货、不露脸、不会英语。
+- **从 0 到 4 万粉，单月变现六位数：Codex 剪辑逆袭 AI 自媒体** — 9 月变现 3 万多，商单占 30%、后端产品占 60%~70%，粉丝群近 6000 人。
+- **不花一分钱！Google Pro 自带一个视频生成工作流** — 把 Gemini、Colab 算力和 Google Flow 额度串起来，一句话生成视频，已上架 skill。
+- **12 月 6 日全国各城同时开局，一起把个人 AI 助理搭起来｜招募组局官** — 12 月 2 日开放报名，12 月 6 日线上直播加线下手把手。
+- **杭州生财开放日 AI 项目路演后，我总结出 9 个 AI 创业判断** — 17 位圈友上台路演后的结论之一：「谁搞定流量，谁才是真正的老板」。
+
+### 圈友在讨论
+- **「咱们生财越来越有意思了」** — 有人晒公众号收入 0.11 元、0.01 元也庆祝，共识是「经常庆功，定能成功」。
+- **Codex 剪辑变现文章** — 原飞书链接被限制分享，作者在评论给出备用链接；最大卡点是出镜不自信。
+- **个人 AI 助理（2026 年 11 月实战活动）** — 有船员问英文电影字幕提取、做成中英对照句子练口语这类任务怎么找现成资料；12 月 1 日新交 392 份作业。
+- **微信贴图号 - 流量主（2026 年 11 月实战活动）** — 船员问自己实拍内容与对标列表对不上标怎么处理；12 月 1 日新交 102 份作业。
+
+### 外部在关注
+- **nexu-io/opengame** — 让 20 多个编程 agent 在 Unity/Unreal 里做游戏，带 100+ 爆款小游戏可改。
+- **Root0ne/gguf-radar** — 不运行模型就能检查 GGUF 文件里的隐藏恶意软件和投毒聊天模板，并生成干净副本。
+- **superpeak 公开 Skill 变现打法** — 一周把 Skill 卖出近 1000 份，公开了 Skill 怎么变现、怎么宣传的做法。
+- **11 月 19 日起非美国公司也可在 ChatGPT 认领商家、发布 Business Agent**。
+
+### 群聊精选
+- **项目与变现** — *虚拟产品不用养号，0 曝光先查敏感词*：平台内置 AI 的养号建议不一定对，以课程手册为准；曝光 0 先查文案敏感词并对照薯条推广异常提示。
+- **项目与变现** — *贴图号独立于公众号，可另赛道起号*：与公众号平级、不共享粉丝，同样要 100 粉开流量主；一个身份证可实名一个贴图号加一个公众号；注销号内容不要搬到新号，会被判搬运。
+- **AI 工具实战** — *小红书一天可发 4 条，间隔 2 小时以上*：100 多阅读属正常水平，不必按限流处理。
+- **AI 工具实战** — *笔记挂商品掉曝光，评论区挂链有分歧*：商品笔记无首页推荐不等于限流，成交优先；优先复盘封面标题，纯 AI 素材不长久，建议 AI 与实拍结合。
+- **官方活动** — *FDE 是企业 AI 化伪命题吗？12 月 3 日分享*：12 月 3 日 19:00–21:00，聚焦 FDE 是否伪命题与企业 AI 化改造的正确姿势。
+
+### SkillHub
+- **热门技能** — 2026 年 11 月航海实战学习（152 人安装）、Money Keywords：找新词新站（144）、小红书指南笔记全链路生成（124）。
+- **新上架** — 主题班会课件宣发图包、医护年终汇报 PPT 助手、SkillBar · 生产级 Skill 调优官、表格商品上架文案、Vidu 视频提示词生成器。
+
+### 同城聚会
+- 12 月 5 日 14:00 · 北京
+- 12 月 5 日 10:00 · 北京
+
+---
+
+*数据来源：TechCrunch · Techmeme · 生财有术 MCP | 生成时间 2026-12-02 07:00 CST*
