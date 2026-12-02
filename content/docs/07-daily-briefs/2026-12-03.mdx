@@ -1,0 +1,211 @@
+---
+title: 2026-12-03 - 每日简报
+description: Google Gemini 4 Live · OpenAI Dots Agent · AWS与Anthropic本地化Claude · Jeff Dean 12亿美元种子轮 · Databricks 2320亿估值 · Meta 375MW TPU · 黄仁勋听证 · Perplexity 抓AI黑客 · 生财有术日报
+---
+
+# 2026-12-03 - 每日简报
+
+> 本报告基于 TechCrunch 与 Techmeme 整理，覆盖 2026-12-03 AI 行业关键动态；后半部分为生财有术日报（2026-12-02）。
+
+---
+
+## 1. Google 发布 Gemini 4 Live，速度提升 3 倍以上，同步推出实时翻译
+
+### 核心要点
+- Google 正式推出 **Gemini 4 Live**，官方称速度是 Gemini 3.8 Live 的 **3 倍以上**。
+- 同步发布 **Gemini 4 Live Translate**，把首次翻译延迟**削减近一半**。
+- 定位为更快、更高质量的实时音频体验，支持**主动式视频**（proactive video）交互。
+
+### 为什么值得看
+实时语音 + 低延迟翻译是 AI Agent 落地的实际瓶颈。首字延迟减半直接决定了「AI 客服 / 语音陪练 / 实时同传」这类场景能否产品化，而不再只是 demo。
+
+### 原文引用
+> [1] Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live (Google / Techmeme) https://www.techmeme.com/261202/p30
+
+---
+
+## 2. OpenAI 向 ChatGPT Plus 推送 Dots Agent，移动端新增独立标签页
+
+### 核心要点
+- OpenAI 开始向 **ChatGPT Plus** 用户推送 **Dots agent**。
+- ChatGPT 移动端同步改版，新增一个专门承载 dots 的标签页（tab）。
+- 属于付费档位的功能扩散，进一步把 Agent 从独立产品拉回主应用。
+
+### 为什么值得看
+付费层正在从「聊天次数」转向「Agent 数量与类型」。Plus 用户拿到新 Agent，意味着 Agent 能力开始按订阅档位计价——做 Agent 的团队要重新评估分发路径。
+
+### 原文引用
+> [2] OpenAI rolls out Dots agent to ChatGPT Plus (TechCrunch) https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/
+
+---
+
+## 3. AWS 与 Anthropic 合作：Claude 首次可跑进企业自己的数据中心
+
+### 核心要点
+- AWS 宣布成为 **Anthropic Claude 本地化部署**的选项之一，企业客户将首次能在**自己的数据中心**运行 Claude。
+- 接入方式是 AWS 全托管的 **AI Factories** 基础设施，同时通过 **Bedrock** 提供。
+- 对数据主权与合规敏感的行业是关键卖点。
+
+### 为什么值得看
+「云厂商 + 模型厂商」的第一家本地化合作，把私有化部署的门槛从自建集群降到了选型清单里。对国内做 To B 交付的团队，这是对标竞品话术的重要参照。
+
+### 原文引用
+> [3] AWS is making Anthropic Claude available on-premises for the first time (TechCrunch) https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+> [4] AWS and Anthropic say enterprise customers will be able to run Claude in their own data centers (Techmeme) https://www.techmeme.com/261202/p14
+
+---
+
+## 4. Jeff Dean 新公司 Discovery Loop 拿到 12 亿美元种子轮
+
+### 核心要点
+- Google 大脑 Jeff Dean 的新公司 **Discovery Loop** 完成 **12 亿美元种子轮**——种子轮规模刷新纪录区间。
+- Dean 未透露具体产品方向，但表示团队**完全用 Agent 从零自建了全部基础设施**。
+- 这是「AI 原生创业公司」资本热度的直接读数。
+
+### 为什么值得看
+12 亿美元种子轮 + 全 Agent 自建基础设施，是当前 AI 创业「高确定性启动资本 + 零人力基础设施」路线的标杆案例。资本押注的不再是产品，而是团队用 Agent 复现整个技术栈的能力。
+
+### 原文引用
+> [5] Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed (TechCrunch) https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/
+
+---
+
+## 5. Databricks 洽谈 20-30 亿美元融资，估值 2320 亿美元
+
+### 核心要点
+- 据 Bloomberg，Databricks 正洽谈由 **TPG 领投**的 **20 亿–30 亿美元**新融资。
+- 投前估值 **2320 亿美元**，较 8 月的 1900 亿上涨约 **22%**。
+- 数据平台层的估值仍在快速抬升。
+
+### 为什么值得看
+「数据 + AI」的基础设施层估值没有随模型层降温而回落，反而加速。说明市场仍在为「拥有客户数据的合规位置」付溢价。
+
+### 原文引用
+> [6] Sources: Databricks is in talks to raise between $2B and $3B in a round led by TPG at a $232B pre-money valuation (Bloomberg / Techmeme) https://www.techmeme.com/261202/p40
+
+---
+
+## 6. 算力军备继续：Meta 洽租 375MW TPU，Google 再投 170 亿美元建数据中心
+
+### 核心要点
+- Meta 正接近两笔交易，每笔规模可能达**数百亿美元**：向 Google 与 Blackstone 合资的 **Crux AI 租赁约 375MW TPU**，并向 Google Cloud 采购容量。
+- Google 宣布在**佐治亚州 Columbia County** 投资 **170 亿美元**建设新数据中心园区，带来约 **450 个长期岗位**；这是继上月怀俄明州 170 亿美元项目后的又一笔。
+- 一周内同时出现「租别人的算力」和「自建算力」两条路径。
+
+### 为什么值得看
+大厂算力策略已经分叉成两条路线：Meta 用租赁对冲自研节奏，Google 用资本开支换垂直整合。同时也说明 TPU 供给已成为第三方可交易的大宗商品。
+
+### 原文引用
+> [7] Sources: Meta nears deals to lease ~375MW of TPUs from Crux AI and for Google Cloud capacity (Bloomberg / Techmeme) https://www.techmeme.com/261202/p35
+> [8] Google plans to invest $17B in a new data center campus in Georgia (Reuters / Techmeme) https://www.techmeme.com/261202/p37
+
+---
+
+## 7. 黄仁勋 12 小时闭门听证：承认对华芯片转移
+
+### 核心要点
+- Nvidia CEO 黄仁勋在长达 **12 小时**的闭门听证后作证，**承认存在对华芯片转移**。
+- 他同时称副总统 **JD Vance 曾向 Nvidia 董事会施压要求恢复其职务**。
+- 听证正值 AI 芯片出口议题在国会升温。
+- 参议院银行委员会另将于 **12 月 17 日**要求商务部长 Lutnick 闭门就芯片出口作证。
+
+### 为什么值得看
+「回流设计 + 规避式分销」这套灰色操作已被公开听证坐实，接下来关注的是出口管制细则与后续合规动作。对依赖 GPU 采购的中国团队，渠道与灰产风险定价要重新算。
+
+### 原文引用
+> [9] Nvidia CEO Jensen Huang's hearing in a word: Yikes (TechCrunch) https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/
+> [10] The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17 (CNBC / Techmeme) https://www.techmeme.com/261202/p11
+
+---
+
+## 8. Perplexity 拦截自主 AI 黑客：用开源 harness 窃取 token
+
+### 核心要点
+- Perplexity 披露拦截到一起**自主 AI 黑客**攻击，其目标是**窃取用户 token**。
+- 攻击使用开源 harness **Cairn**，与广泛使用的 **Artex** 黑客工具思路相近。
+- AI 驱动的自动化攻击开始进入真实凭证窃取链条。
+
+### 为什么值得看
+AI 攻击已经从「生成钓鱼文案」升级到「自主跑完利用链」。防御侧必须假设攻击者是有自主循环的执行体，而不是一次性脚本。
+
+### 原文引用
+> [11] Perplexity caught an autonomous AI hacker trying to steal tokens (TechCrunch) https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+
+---
+
+## 附：政策与合规观察（简记）
+
+- **Bernie Sanders 宣布 AI 是「国家紧急状态」**，呼吁国会「阻止人类灾难」，时间点正好在黄仁勋作证期间。（TechCrunch）https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/
+- **Meta / Instagram 收紧 AI 标识**：可能被误认为真实照片的写实 AI 生成内容必须加 AI 披露，无标注写实 AI 内容不得进入推荐流。（Techmeme / TechCrunch）https://www.techmeme.com/261202/p13
+- **NSA、CISA、ONCD**：美国 AI 公司披露了影响部分在用密码学的发现，但「不构成即时且广泛的威胁」；同时 NSA 敦促加速向**后量子密码**迁移，称对手已在囤积加密数据待日后解密。（Techmeme）https://www.techmeme.com/261202/p34
+- **中国公司考虑聚簇合规出口的 Nvidia 桌面级 GPU（如 RTX Pro 5500）**做 AI 训练，作为出口规则下的备选方案。（Techmeme）https://www.techmeme.com/261202/p12
+
+---
+
+## 引用列表
+
+[1: Google launches Gemini 4 Live, 3x+ faster than Gemini 3.8 Live](https://www.techmeme.com/261202/p30)
+[2: OpenAI rolls out Dots agent to ChatGPT Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
+[3: AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)
+[4: AWS and Anthropic say enterprise customers will be able to run Claude in their own data centers](https://www.techmeme.com/261202/p14)
+[5: Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/)
+[6: Databricks in talks to raise $2B-$3B at a $232B pre-money valuation](https://www.techmeme.com/261202/p40)
+[7: Meta nears deals to lease ~375MW of TPUs from Crux AI and Google Cloud](https://www.techmeme.com/261202/p35)
+[8: Google plans to invest $17B in a new data center campus in Georgia](https://www.techmeme.com/261202/p37)
+[9: Nvidia CEO Jensen Huang's hearing in a word: Yikes](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
+[10: Lutnick to testify behind closed doors on Nvidia chip exports on December 17](https://www.techmeme.com/261202/p11)
+[11: Perplexity caught an autonomous AI hacker trying to steal tokens](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
+[12: Bernie Sanders declares AI a 'national emergency'](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)
+[13: Meta expands AI labeling requirements to photorealistic images](https://www.techmeme.com/261202/p13)
+[14: NSA urges faster shift to post-quantum cryptography](https://www.techmeme.com/261202/p34)
+[15: Chinese companies consider clustering export-compliant Nvidia desktop GPUs](https://www.techmeme.com/261202/p12)
+
+---
+
+## 💰 生财有术日报 · 2026-12-02
+
+> 以下内容由生财有术 MCP (scys-mcp) 抓取，数据为 2026-12-02（周三）期。
+
+### 今日信号
+- **小红书用 AI 做情感图卖潮汕话梅，已售 40 万单** — 9.9 元一袋（原价 24.9），限购 50 件，全篇无推销词，用户「先被感动才发现能买」。
+- **知乎好物的思路搬来做小红书带货，开店两个多月营业额近两万、利润 80%** — 在素人求助贴评论区挂联盟商品链接；测试两天只出 3 单，10 月预估佣金 125.76 元。
+- **广电总局专项治理微短剧，现实题材、合规服务、出海赛道迎新机会** — 12 月 1 日起严打低俗、限制「霸总」等雷同题材、年内取消看剧送现金，落实全量审核。
+- **有人用 AI 把传统知识做成可交互网页，单篇笔记点赞破千** — 1000 多粉丝的号把《道德经》做成可视化网页卖 4.99 元，用 Codex 搭交互。
+- **有人用 AI 做小游戏，30 万玩家产品 90 天有收入** — 上班族白天上班、晚上做细分剧情游戏，靠内购、广告或付费完整版变现。
+
+### 今日精华
+- **没有 PPT 的 AI 线下分享：我帮 11 位圈友解决了 AI+微信的真实问题** — 提前收集问题、跳过讲授逐个解决；作者称到场者都连上了微信，但也有些场景其实不必打通。
+- **从潜水观望，到开放日路演第一：用 AI 重构业务** — 作者 Leo 在北京做了十几年国际教育，2018 年创业，最多带过 150 人团队。
+- **今晚个人 AI 助理航海直播 1400+ 人在线** — 补发亦仁同款工具清单：微信输入法替掉 typeless、ego lite 给 AI 单独开浏览器。
+- **全国线下共学招募，近 100 个组局官报名，40 城将办六七十场活动** — 城市没发起可自己发起第一场，半天线下共学，scys.com/meeting 报名。
+
+### 圈友在讨论
+- **12 月 6 日全国各城同时开局** — 评论提到小城市 i 人多、破冰难，需要某个组局官先迈第一步；也有新手说没视频步骤跟不上。
+- **AI 编程细分赛道：0 基础小白如何从 0-1 跑通小程序定制** — 评论多是「看完真能直接跑通」这类好评，详情需点开原帖。
+- **个人 AI 助理（2026 年 11 月实战活动）** — 作业疑问集中在 .md 当数据库骨架撑不撑得住、怎么整理成可复用要求。
+- **微信贴图号 - 流量主（2026 年 11 月实战活动）** — 提问集中在没有推荐流量，以及刷粉后依然没有推荐流量。
+
+### 外部在关注
+- **nexu-io/opengame** — 内置 100 多款可改的爆款小游戏，支持 20 多个编码 agent，可发布到 TapTap、微信。
+- **闲鱼四个副业方向** — 第一个虚拟资料（无进项成本），第二个卡券，第三个倒爷；卡券与倒爷玩家受冲击，多贴着成本在卖。
+- **趣味测试类在小红书上特别容易出单** — AI 生成趣味测试，客单价低、转化强，个人和虚拟资料店铺都能做。
+- **获客几千客资的教培图文玩法** — 做教辅资料可直接套用这套图文玩法，线上老师、线下机构都适用。
+
+### 群聊精选
+- **项目与变现** — *小红书测品：一周打一个人群，先发够量*：两个品一起测、每天 3～5 篇发够量；单卡累计建议 24～40 篇，量没到不要急着换品。
+- **项目与变现** — *小红书违规：能改先改，自动操作放小号*：AI 自动打开小红书查笔记有账号风险，评论区复制粘贴发商品会禁言 1～2 天。
+- **AI 工具实战** — *微信记录接入 AI：只读备份，别碰发消息*：自动发消息和 RPA 封号风险高，不建议；任何「保证不封号」的承诺都不可信。
+- **AI 工具实战** — *AI 助理规则：总文件留原则，细则下沉项目*：总 agent.md 只留框架性大原则，具体细则下沉到项目规则文件，避免规则膨胀占上下文。
+- **官方活动** — *12 月 6 日 AI 助理共学：线上可看，线下自带电脑*：广州 99 元为保证金签到后退回；郑州设东站、高新、二七万达三场，内容相同、费用 AA。
+
+### SkillHub
+- **热门技能** — 2026 年 11 月航海实战学习（228 人安装）、小红书虚拟产品选品助手（147）、Money Keywords：找新词、新站（121）。
+- **新上架** — 中文教育课件一体化制作、小学数学同步练习、减肥笔记发布卡生成器、小红书评论驱动笔记提效、家长会课件·年级派生器。
+
+### 同城聚会
+- 12 月 6 日 13:30 · 北京
+- 12 月 5 日 14:00 · 北京
+
+---
+
+*数据来源：TechCrunch · Techmeme · 生财有术 MCP | 生成时间 2026-12-03 07:00 CST*
