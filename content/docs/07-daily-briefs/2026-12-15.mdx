@@ -1,0 +1,173 @@
+---
+title: 2026-12-15 - 每日简报
+description: Perplexity 350亿估值 · OpenAI Skydive 语音操控 · Google Gemini Agent · ClickHouse 250亿 · Oracle 云增长80% · AI 攻击政府网站 · 钻石散热 · 活口
+---
+
+# 2026-12-15 - 每日简报
+
+> 本报告基于 TechCrunch 与 Techmeme 整理，覆盖 2026-12-15 AI 行业关键动态。
+
+---
+
+## 1. Perplexity 以 350 亿美元估值完成新一轮融资，英伟达参投
+
+### 核心要点
+- CEO Aravind Srinivas 周一在 LinkedIn 公布：Perplexity 最新一轮融资估值达 **350 亿美元**，获得「英伟达大力支持」，**融资额未披露**
+- 对比 2025 年 9 月的 2 亿美元融资 / 200 亿估值，半年多估值上涨 75%
+- 转型 FDE（Forward Deployed Engineer）驱动的企业市场见效：**企业业务占营收 48%**，覆盖财富 100 强中的 52 家
+- 年内已处理 **1+ quadrillion（百万亿）级 token**，其中 **74% 来自 Computer 或 Teammates 的 agent 任务**
+
+### 为什么值得看
+AI 浏览器赛道的消费端兴趣在退潮，但企业 agent 的钱还在流。Perplexity 用「企业占比过半 + token 处理量」把叙事从搜索产品切换成 agent 基础设施——这是 To B 创业最值得抄的一页：**先做高价值交付岗位（FDE），再把交付过程沉淀成产品**。
+
+### 原文引用
+> [1] Perplexity raises at $35 billion valuation with participation from Nvidia (TechCrunch)
+
+---
+
+## 2. OpenAI 推出 Skydive：语音直接操控电脑，比现有 Voice 快 17 倍
+
+### 核心要点
+- Skydive 是桌面版 ChatGPT 的新功能，通过**说话**让模型操作电脑，OpenAI 称比现有 Voice 方案快 **17 倍**
+- 需解锁并组合「电脑使用」与「语音」两项能力，依赖高能力模型（**Astra**）与基础设施侧的低延迟投入
+- 最快模式下每分钟可点击 **300 次**，约为 ChatGPT 中 **Terra 模型的 26 倍**
+- 面向 Pro 用户（macOS），token 消耗量大，官方形容为「compute-intensive」
+- 基于 GPT-6.1 Terra 构建，使用实时视频流辅助动作决策
+
+### 为什么值得看
+语音交互的分水岭不在「能不能说」，而在**延迟是否低到可以当作鼠标键盘的替代**。Sam Altman 把 Skydive 类比为「从鼠标键盘到多点触控的跃迁」。对做 To B 工具的人：低延迟的语音-行动闭环正在打开无键盘工位（车间、医护、仓储、运维现场）的入口。
+
+### 原文引用
+> [2] OpenAI's Skydive offers high-speed voice-controlled computer use (TechCrunch)
+> [3] OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text (Axios / Techmeme)
+
+---
+
+## 3. Google 推出 Gemini agent 新标签页，正面对标 Instinct 与 OpenAI Dot
+
+### 核心要点
+- 新的 **Agent 标签页**提供单一对话线程，可跨消息传递上下文，与 Instinct、OpenAI 的 Dot 同构
+- 连接 Calendar / Gmail / Drive，可研究商品、比价监控、通过 **UCP（Universal Commerce Protocol）下单**、代用户打电话询价与预约
+- 借助新语音模型，可代表用户致电商家查库存、问服务价格、订位，并汇总任务结果
+- 美国区 Android 上线 Google Messages 连接器：读取短信、总结对话、代拟并发送回复
+- Gemini Live 扩展至 **70+ 语言**（iOS/Android），支持对视频画面提问与购物识别
+- 目前面向美国、加拿大、澳大利亚、韩国用户开放
+
+### 为什么值得看
+「一个 Agent 标签页 + 打通个人数据 + 能下单能打电话」是消费级 agent 的完整闭环定义。而 **UCP 这类协议层**（agent ↔ 商户）比模型能力更能决定谁赢——谁掌握交易协议，谁就掌握抽佣权。
+
+### 原文引用
+> [4] Google's new Gemini agent takes on Muse and Instinct (TechCrunch)
+
+---
+
+## 4. ClickHouse 融资 5 亿美元，估值升至 250 亿
+
+### 核心要点
+- 面向 AI agent 的数据库/数据基础设施公司完成 **5 亿美元 E 轮**，由高盛 Alternatives Growth Equity 领投，估值 **250 亿美元**
+- 一年前（今年 1 月）刚以 150 亿估值完成 4 亿美元 D 轮（Dragoneer 领投）
+- 产品含托管 Postgres、可观测性与安全服务，宣称可存 PB 级数据、**每秒扫描数十亿行**并毫秒级返回，在大量 agent 并发下成本远低于传统数据库
+- 今年 5 月时 ARR 为 2.5 亿美元、4000 家客户；到 12 月已超 **5000 家客户**
+- 今年 1 月融资后收购了开源 LLM 可观测平台 Langfuse
+
+### 为什么值得看
+Agent 时代最硬的护城河不是模型，是**给 agent 用的数据基建**。ClickHouse 从 150 亿到 250 亿只用了 11 个月，说明「数据库 for agents」是当前 AI 投资中确定性最高的落点之一。
+
+### 原文引用
+> [5] ClickHouse raises $500M at $25B valuation from Goldman Sachs (TechCrunch)
+
+---
+
+## 5. Oracle Q2 营收 221 亿同比增 38%，云收入增 80%
+
+### 核心要点
+- 甲骨文 Q2 营收 **221 亿美元**，同比增长 **38%**；云收入 **143 亿美元**，同比增长 **80%**，双双超预期
+- 同时给出 Q3 营收高于市场预期的指引，股价盘后上涨
+- 这是在 AI 数据中心资本开支推动下，传统数据库厂商向 AI 基础设施转型的直接财务证据
+
+### 为什么值得看
+云收入翻倍式增长说明 **AI 算力需求已经开始体现在报表上**，而不只是新闻稿里的意向。对创业者的现实含义：算力/机房/电力这条链上的公司，未来两年的现金流确定性高于纯应用层。
+
+### 原文引用
+> [6] Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B (CNBC / Techmeme)
+
+---
+
+## 6. Antares Nuclear 5 个月内融资 9.35 亿美元，估值 40 亿
+
+### 核心要点
+- 核裂变创业公司 Antares 周一宣布 **4.65 亿美元 D 轮**，投后估值 **40 亿美元**，Paradigm 领投，混合股权与债权
+- 距 7 月的 4.7 亿美元 C 轮仅约 5 个月，累计融资 **9.35 亿美元**
+- 计划建设 **100 千瓦至 1 兆瓦** 小型模块化反应堆（1 兆瓦约可供 750 户家庭）
+- 明年将在爱达荷国家实验室实现堆首次发电，首个商业规模反应堆计划 **2028 年部署于美军设施**
+- 过去一年美国裂变创业公司合计融资超 **46 亿美元**：Standard Nuclear 1.4 亿、X-energy 7 亿、Radiant 3 亿、Last Energy 1 亿，X-energy 今年 4 月完成 10 亿美元 IPO
+
+### 为什么值得看
+AI 电力需求正在把核能从小众赛道推成基础设施主线。「AI → 电 → 核」是 2026 年最确定的产业外溢之一。
+
+### 原文引用
+> [7] Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise (TechCrunch)
+
+---
+
+## 7. AI 自动攻击工具批量攻破美国政府网站，漏洞 CVE-2026-142748
+
+### 核心要点
+- 研究人员披露 Microsoft Web 服务器软件新漏洞 **NemesIIS（CVE-2026-142748）**，无需凭据即可完全控制服务器
+- 微软 12 月 8 日发布紧急补丁，但漏洞披露后数小时内即被大规模利用，**至少 80 个政府系统被攻破**（SOCRadar、InfraWatch 监测）
+- 攻击使用开源 **Artex** AI 黑客工具，可自主完成攻击；研究人员因攻击者把 Artex 系统暴露在公网而发现目标
+- 攻击笔记使用中文；背后主体未知
+
+### 为什么值得看
+这是「AI 用于攻防」从演示走向规模化的标志性事件，且防护窗口只有几天。**运维侧的直接动作：所有跑在 Windows Server 上的站点，立即核对 12 月 8 日补丁是否已打。** 这是每个部署了 IIS 的团队这周都该做的事。
+
+### 原文引用
+> [8] A fresh wave of AI-led hacks hit dozens of US government websites (TechCrunch)
+
+---
+
+## 8. Kara 获 820 万美元种子轮：用实验室培育钻石给 AI 芯片散热
+
+### 核心要点
+- YC 创业公司 Kara 完成 **820 万美元种子轮**，Initialized Capital 领投，Paul Graham、Matt Bellamy、Jason Miller 个人跟投
+- 路径不是重建数据中心，而是**把芯片周围的铜换成金刚石**——金刚石导热率约为铜的 5 倍，薄片把局部热点迅速摊开，交由常规风冷/液冷带走
+- CEO Aarin Jhaveri 出身家族五代钻石生意，CSO Anuveer Chadha 曾任职劳伦斯伯克利国家实验室
+
+### 为什么值得看
+散热正在成为 AI 算力的硬瓶颈之一（等离子吹风、浸没式冷却之外的新解法）。对做私有化部署/边缘推理的人：**液冷之外还有钻石散热这条硬件红利路径值得跟踪**。
+
+### 原文引用
+> [9] Kara raises $8.2M to cool AI chips with lab-grown diamonds (TechCrunch)
+
+---
+
+## 🌊 深度思考（来源：追本之箭）
+
+### 活口（2026-12-12，站内最新）
+
+> 说明：追本之箭自 2026-12-12 后未更新新文，本期沿用站内最新一篇。
+
+- 核心观点：在从没人公开认错过的地方，第一例必须由**有处置权的人先认错**来开——下属先认错只证明一个人敢冒险，掌权者先认错才真正改变「认错的预期价格」；可信不是承诺的音量，而是承诺在不利场景里兑现的记录。
+- 落地判据：下次复盘别问「大家敢不敢认错」，问一个更窄的问题——「这里有没有一项被公开撤销的判断，留下了补救记录，而提出更正的人还能把下一句话说完？」
+- 🔗 https://think.x.fish/%E6%B4%BB%E5%8F%A3.html
+
+---
+
+## ⚠️ 生财有术日报 · 抓取失败
+
+本期的生财有术日报板块未能抓取：scys-mcp 的 OAuth 授权已失效（`OAuthNonInteractiveError: non-interactive environment and no cached tokens found`）。修复需手动执行 `hermes mcp login scys-mcp` 完成重新授权。本报告不包含任何生财内容，避免以编造信息填充。
+
+---
+
+## 引用列表
+
+[1: Perplexity raises at $35 billion valuation with participation from Nvidia](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
+[2: OpenAI's Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
+[3: OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text](https://www.techmeme.com/261214/p44#a261214p44)
+[4: Google's new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)
+[5: ClickHouse raises $500M at $25B valuation from Goldman Sachs](https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/)
+[6: Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B](https://www.techmeme.com/261214/p49#a261214p49)
+[7: Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/)
+[8: A fresh wave of AI-led hacks hit dozens of US government websites](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/)
+[9: Kara raises $8.2M to cool AI chips with lab-grown diamonds](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/)
+[10: 活口 · 追本之箭](https://think.x.fish/%E6%B4%BB%E5%8F%A3.html)
