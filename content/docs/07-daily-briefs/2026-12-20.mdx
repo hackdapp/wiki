@@ -1,0 +1,136 @@
+---
+title: 2026-12-20 - 每日简报
+description: Anthropic Rattle 形式化验证语言 · Claude 预训练研究受限 · FAA AI 空管争议 · 阿里 AI ARR 44.7 亿美元 · AI 网络攻击激增 · Agent 岗位薪资溢价 · 深度思考
+---
+
+# 2026-12-20 - 每日简报
+
+> 本报告基于 TechCrunch / Techmeme 整理，覆盖 2026-12-20 AI 行业关键动态。生财有术日报本期抓取失败，不含该板块。
+
+---
+
+## 1. Anthropic 发布 Rattle：Rust 风格、内建形式化验证的编程语言
+
+### 核心要点
+- Anthropic 放出 **Rattle**——一款类 Rust 语言，把**形式化验证内置进编译流程**，专门用于校验 AI 生成的代码。
+- 定位为**未经审计的研究预览**，官方明确表示后续不会维护（The New Stack / Techmeme）。
+- 与之配套，Anthropic 也在收紧研究边界：官方限制 Claude 用于 LLM 预训练研究，理由是安全（TechCrunch）。
+- Interconnects AI 的 Nathan Lambert 反驳：这项举措**预设 AI 知识本身是社会风险、且 AI 比现实更接近其「终局」**，更像是对竞争者的技术压制。
+
+### 为什么值得看
+「模型写代码 → 需要机器可判定的正确性」这条链路正在被语言层工具补齐。形式化验证一旦成为默认选项，AI 辅助开发的验收成本会从「人肉 review」转向「可证明」。
+
+### 原文引用
+> [1] Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code (https://www.techmeme.com/261219/p13)
+> [2] Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors? (https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+> [3] Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk (https://www.techmeme.com/261219/p12)
+
+---
+
+## 2. FAA 的 AI 空管试点引发内部质疑
+
+### 核心要点
+- FAA 一名空管人员向 TechCrunch 表示，AI 工具 **SMART 系统**的"仓促集成"让同事"困惑且沮丧"（whistleblower）。
+- 同日《纽约时报》曝出：FAA 高层推动让 AI 承担部分空管职责，11 月一次会议上有官员描述计划**由 AI 指挥高空飞行器**。
+- 两份材料指向同一件事：**AI 进关键基础设施的节奏，已经快过了人的适应速度**。
+
+### 为什么值得看
+空管是容错率最低的场景之一。AI 代理进真实世界的高风险环节时，「谁承担误判责任」比「模型准不准」更先成为瓶颈。
+
+### 原文引用
+> [4] FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated' (https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+> [5] Sources: FAA officials push for AI to take over some air traffic duties (https://www.techmeme.com/261218/p48)
+
+---
+
+## 3. 阿里 AI 年化收入 ARR 突破 44.7 亿美元，年度目标提前三个月达成
+
+### 核心要点
+- 阿里集团来自 AI 模型与应用的 **ARR 超过约 44.7 亿美元**，**比全年目标提前 3 个月**达成（SCMP）。
+- 增长的主要引擎来自其 **HappyWan 视频模型**相关的应用收入。
+- 这是全球主要厂商中少见的、把 AI 收入规模与达成节奏都公开数字化的样本。
+
+### 为什么值得看
+国内大厂 AI 商业化第一次出现「可对标、可按年复利」的公开口径。对做 AI 应用生意的团队，这直接说明视频模型正在成为可收费的产品形态，而不只是能力演示。
+
+### 原文引用
+> [6] Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early (https://www.techmeme.com/261219/p4)
+
+---
+
+## 4. AI 驱动攻击激增：CrowdStrike 观测到 7→11 月增长 91 倍
+
+### 核心要点
+- CrowdStrike 数据：**AI 辅助攻击事件从 7 月到 11 月暴涨 91 倍**（WSJ）。
+- 保险侧同步承压：全球最大保险经纪 **Marsh 一周收到 141 起美国网络保险理赔**，而 2025 年周均仅 13 起（FT），量级超 10 倍。
+- 企业侧应对开始极端化：部分 CEO 聘请谈判专家，并把关键记录**打印成纸质**（WSJ）。
+- TechCrunch 同期报道《Cybersecurity leaders are not alright》：CISO 群体普遍感到被 AI 驱动的攻击压过。
+- Crypto 领域同现纪录：Chainalysis 称 **2026 年加密货币被盗规模达 100 亿美元**，为 2025 年 43.4 亿的两倍多，350+ 起事件中约 80 亿疑似朝鲜关联。
+
+### 为什么值得看
+攻击成本曲线正在坍缩，而保险与合规成本正在暴涨——这两条曲线交叉的位置，就是 2027 年企业安全预算的定价锚。
+
+### 原文引用
+> [7] Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; AI-assisted hacks surged 91x (https://www.techmeme.com/261219/p2)
+> [8] Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average (https://www.techmeme.com/261219/p1)
+> [9] Cybersecurity leaders are not alright (https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)
+> [10] Crypto theft hit a record $10B in 2026 (https://www.techmeme.com/261219/p10)
+
+---
+
+## 5. 就业与资本市场：Agent 岗位溢价，与 34% 的散户 AI 敞口
+
+### 核心要点
+- 招聘数据（Indeed）：美英软件岗位中提及 **agentic AI** 的比例从 1 月约 **5%** 升至 11 月约 **12.5%**，这类岗位通常薪资更高（FT）。
+- 资产侧：研究显示 **AI 相关股票占普通美国散户投资组合的 34%**，一旦 AI 板块降温将同时冲击消费者与整体经济（FT）。
+- 基础设施侧：**Micron** 计划在纽约州锡拉丘萨附近投资 **1000 亿美元**建 mega fab，预计创造 **9000 个岗位**，当地支持度高于全国性的反 AI 情绪（CNBC）。
+- 算力金融侧：**CoreWeave** 单季利息支出约 **8.5 亿美元**、Q3 亏损 **7.09 亿美元**，本财年计划支出最高 **390 亿美元**，约为其预期营收的 3 倍（NYT）。
+
+### 为什么值得看
+需求端（岗位）与供给端（资本开支）同时扩张，而散户端的集中度已高到能反向影响宏观。三条线一旦共振，波动会比 2025 年更陡。
+
+### 原文引用
+> [11] Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November (https://www.techmeme.com/261219/p7)
+> [12] AI-related stocks make up 34% of the average US retail investor's portfolio (https://www.techmeme.com/261219/p3)
+> [13] A look at Micron's planned $100B megafab near Syracuse, NY (https://www.techmeme.com/261219/p9)
+> [14] A profile of CoreWeave, which pays ~$850M in quarterly interest (https://www.techmeme.com/261219/p8)
+
+---
+
+## 6. 深度思考 · 追本之箭
+
+### 活口（2026-12-12）
+
+团队说「欢迎犯错」的口号是否真能检验？看一次具体失误：有没有人说清「我当时判断了什么、哪项依据失败了」，有没有留下补救动作与失败原因供后来者查询，以及提出更正的人是否仍能参与下一次讨论。**只有宽恕没有修复，旧模型继续营业；只有追责没有发言权，旁观者会更晚报错。** 没有先例时，第一个认错者无法自证安全——**先例只能由掌权者先拿自己的判断开刀造出来。**
+
+🔗 https://think.x.fish/活口.html
+
+### 世界不回话时（2026-11-28）
+
+回执原本只是「行动有效」的证据，被无声地升格成「你这个人过得下去」的凭证——奖赏的发放权因此落到出题人手里。当世界长期不签收，沉默至少有四种：延迟、不透明、不可控、死通道；只有第四种才意味着因果链真的断了。**把全部沉默都按最坏解释处理，就会在没有证据时先给所有行动判死刑。**
+
+🔗 https://think.x.fish/世界不回话时.html
+
+---
+
+> ⚠️ 生财日报抓取失败：`scys-mcp` OAuth 凭据已失效，需手动执行 `hermes mcp login scys-mcp` 重新授权后恢复。本期不含生财有术板块。
+
+---
+
+## 引用列表
+[1: Anthropic releases Rattle](https://www.techmeme.com/261219/p13)
+[2: Is Anthropic restricting AI research for safety?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+[3: Anthropic's plan to block Claude from LLM pretraining research](https://www.techmeme.com/261219/p12)
+[4: FAA whistleblower on AI rollout](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+[5: FAA officials push for AI to take over air traffic duties](https://www.techmeme.com/261218/p48)
+[6: Alibaba AI ARR surpasses $4.47B](https://www.techmeme.com/261219/p4)
+[7: AI-assisted hacks surged 91x](https://www.techmeme.com/261219/p2)
+[8: Marsh cyber insurance claims](https://www.techmeme.com/261219/p1)
+[9: Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)
+[10: Crypto theft hit a record $10B in 2026](https://www.techmeme.com/261219/p10)
+[11: Indeed agentic AI job share](https://www.techmeme.com/261219/p7)
+[12: AI stocks make up 34% of retail portfolios](https://www.techmeme.com/261219/p3)
+[13: Micron's $100B megafab](https://www.techmeme.com/261219/p9)
+[14: CoreWeave profile](https://www.techmeme.com/261219/p8)
+[15: 活口](https://think.x.fish/活口.html)
+[16: 世界不回话时](https://think.x.fish/世界不回话时.html)
