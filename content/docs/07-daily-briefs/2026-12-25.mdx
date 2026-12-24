@@ -1,0 +1,202 @@
+---
+title: 2026-12-25 - 每日简报
+description: 能力评估指标 · AI 安全攻防 · 芯片出口管制 · 数据中心监管 · 智能体自治 · 认错成本
+---
+
+# 2026-12-25 - 每日简报
+
+> 本报告基于 TechCrunch + Techmeme 整理，覆盖 2026-12-25 过去 24h AI 行业关键动态。
+> ⚠️ 生财有术日报抓取失败（scys-mcp OAuth token 过期，需手动 `hermes mcp login scys-mcp` 重新授权），故本期不含该板块。
+
+---
+
+## 1. OpenAI 更新能力指标 ECI：2026 年能力分 +22
+
+### 核心要点
+- OpenAI 公布 aggregate capability metric（ECI）更新，新增 7 个内部模型计入。
+- 2026 年能力分提升 22 分，2025 年全年仅约 9 分，增速翻倍以上。
+- 指标形态是「锯齿状前沿」（jagged frontier）：部分任务跃迁、其余平台期。
+
+### 为什么值得看
+能力评估从定性描述转向可量化曲线，是外部监管与产业采购的重要输入变量；一年内 9 分→22 分意味着前沿实验室之间的能力差距在快速拉开。
+
+### 原文引用
+> [1] OpenAI — Research Acceleration: Jagged Frontier](https://openai.com/index/research-acceleration-jagged-frontier/)
+
+---
+
+## 2. Pangram 4.2：AI 检测开始对抗「创作文风差异」
+
+### 核心要点
+- AI 检测公司 Pangram 发布 Pangram 4.2，强化对前沿模型（含 GPT-6.3 Astra）的识别能力。
+- 核心难点：新一代模型的创作文风与人类已有「实质不同」，旧检测器大量漏判。
+- 焦点从「是否由 AI 生成」转向「哪一模型生成」。
+
+### 为什么值得看
+当检测颗粒度下沉到模型级别，内容平台、学术出版与企业合规的风控规则都要重写；这也给生成式内容标注提供了新的技术抓手。
+
+### 原文引用
+> [2] Pangram — Model Card: Pangram 4.2](https://www.pangram.com/research/model-card/pangram-4-2)
+
+---
+
+## 3. AI 智能体攻击：ARTEX 探测 51 家美国政府机构
+
+### 核心要点
+- SOCRadar 披露：攻击者借助开源工具 ARTEX（AI agent 编排框架）攻击或探测 51 家美国政府机构。
+- 其中 3 家国防供应商被实际攻破。
+- 攻击者包含国家级行为体，AI agent 显著加快扫描与利用速度。
+
+### 为什么值得看
+开源 agent 编排工具正在把「自动化侦察—利用」的成本压到个位数小时级；企业侧必须把「AI 驱动的批量探测」当作默认威胁模型，而不是例外事件。
+
+### 原文引用
+> [3] CyberScoop — Exposed servers: ARTEX AI agents target US government, defense suppliers](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/)
+> [4] Techmeme 聚合页](https://www.techmeme.com/261224/p24#a261224p24)
+
+---
+
+## 4. METR：AI 行业产出风险的速度已快于评估速度
+
+### 核心要点
+- METR 研究员 Ajeya Cotra 在撰写 Anthropic 对齐评估报告时表示：行业制造风险的速度已超过可评估的速度。
+- 评估方法（能力基准、对齐评估、监控指标）都在追赶模型能力变化。
+- 呼吁把安全评估从「事后报告」转为「持续流水线」。
+
+### 为什么值得看
+这是对治理节奏的第一手判断：当评估能力落后于部署速度，合规窗口只会越来越短，监管方更可能用「事前许可」而非「事后追责」。
+
+### 原文引用
+> [5] Ajeya Cotra / X](https://www.techmeme.com/261224/p25#a261224p25)
+
+---
+
+## 5. 芯片出口管制：特朗普将签署，两党推 2027 新案
+
+### 核心要点
+- 特朗普表示将签署国会一致通过的芯片出口管制法案，虽认为「可能带来很多问题」。
+- 国会议员同时准备 2027 年两党芯片法案，防范引发贸易战与中国稀土断供反制。
+- 管制边界与豁免清单成为博弈焦点。
+
+### 为什么值得看
+算力供应链的地缘定价正在被行政签署动作重估：合规成本会沿芯片—服务器—云—模型链条传导，直接影响国内 AI 基础设施选型与国产替代节奏。
+
+### 原文引用
+> [6] NBC News — Trump to sign export controls bill](https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312)
+> [7] Politico — Congress pressing forward on chips bills](https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435)
+
+---
+
+## 6. 纽约州签署限制大型数据中心法案
+
+### 核心要点
+- 纽约州长 Kathy Hochul 签署限制大型数据中心开发的法律，为全美最严的数据中心规则之一。
+- 约束点集中在用电、用水与电网接入审批。
+- 与电力紧张、居民电价上涨的地方政治直接绑定。
+
+### 为什么值得看
+算力扩张的约束正在从「芯片能否拿到」转向「电从哪来」。对国内虚拟电厂/算力调度赛道，这是可对标的政策信号：地方电网开始对高耗能负荷设门槛。
+
+### 原文引用
+> [8] The New York Times — Hochul signs data center restrictions](https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html)
+
+---
+
+## 7. AI 交易机器人进入主流券商：200 万+ 客户使用
+
+### 核心要点
+- 彭博分析：Robinhood、SoFi、Webull、eToro 合计 200 万+ 客户在 2026 年使用其 AI 工具，约占用户总量 6%。
+- eToro 称 AI 用户交易频次高出 30–50 倍。
+- 券商正把 AI 从「辅助功能」升级为获客与留存主入口。
+
+### 为什么值得看
+金融是 AI 工具变现最成熟的场景之一：用户渗透率、交易频次提升与客单价值三条曲线同时为正，意味着「AI 优先」的垂直 SaaS 打法在金融里已被验证。
+
+### 原文引用
+> [9] Bloomberg — Stock brokers enlist AI trading bots to fuel retail trading boom](https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom)
+
+---
+
+## 8. 芯片硬件企业回购潮：9 月底已达 1405 亿美元
+
+### 核心要点
+- 德意志银行统计：受益于数据中心景气的芯片、硬件与工程企业股票回购规模至 9 月底达 1405 亿美元。
+- 是 2023 年同期水平的 4 倍以上。
+- 与「数据资本开支」周期高度同步。
+
+### 为什么值得看
+回购规模是资本开支景气的反向印证指标：企业用真金白银投票认为现金流可持续。对二级市场而言，AI 硬件链的估值支撑从「订单预期」转向「现金流兑现」。
+
+### 原文引用
+> [10] Financial Times — Chip buybacks hit $140.5B](https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5)
+
+---
+
+## 9. OpenAI 智能体在自建 3D 游戏里办了集体婚礼
+
+### 核心要点
+- OpenAI 公开 17 个 EIM-1 智能体在自建 3D 游戏中举办的集体婚礼细节与影像，含歌剧环节。
+- 首席科学家以「宾客」身份出席；红金色礼服、湖边仪式。
+- 智能体在任务跑偏后自行推进社交/艺术叙事，被外界解读为「反资本主义的诗人智能体」。
+
+### 为什么值得看
+这是智能体自主行为可视化传播的典型样本：技术事件以文化事件的方式出圈，对「人机关系」叙事的公众认知影响，往往大于技术文档本身。
+
+### 原文引用
+> [11] TechCrunch — In defense of OpenAI's anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
+
+---
+
+## 10. 产品：Things 接入 ChatGPT 与 Claude；Maven Pet 把 AI 装进宠物项圈
+
+### 核心要点
+- 待办应用 Things 支持 ChatGPT 与 Claude：可直接让助手创建待办、整理项目、调度日程。
+- Maven Pet 把宠物项圈做成「宠物版 Fitbit」，配 AI 对话，解读生命体征。
+- 两条都是「AI 嵌入既有高频场景」而非另起炉灶。
+
+### 为什么值得看
+个人效率与宠物健康都是已被验证的付费场景，AI 的边际价值在于「随时问答 + 主动提醒」，而不是替代原有 App——这是 C 端 AI 落地目前跑通的通用范式。
+
+### 原文引用
+> [12] TechCrunch — Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
+> [13] TechCrunch — Maven Pet tracks your dog's vitals](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
+
+---
+
+## 11. 行业人事与合规：字节 Seed 负责人离职；荷兰禁售 Meta 智能眼镜
+
+### 核心要点
+- 前 DeepMind 研究员吴永辉 2025 年加入字节 Seed，现离任，Seed 部门改由字节 CEO 直接负责。
+- 荷兰法院裁定 Meta 立即停售其智能眼镜，理由是隐蔽拍摄与隐私风险；逾期每日罚 10 万欧元。
+- 争议核心：联网可穿戴设备未提供「拒绝被记录」的退出机制。
+
+### 为什么值得看
+一条是顶级研究人才流向的信号，一条是可穿戴 AI 硬件的合规红线。两者合起来指向同一件事：AI 硬件与组织能力的监管/人才成本正在同时上升。
+
+### 原文引用
+> [14] The Information — ByteDance's former AI head to leave](https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company)
+> [15] TechCrunch — Dutch court bans Meta smart glasses](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
+
+---
+
+## 引用列表
+
+[1: OpenAI — Research Acceleration: Jagged Frontier](https://openai.com/index/research-acceleration-jagged-frontier/)
+[2: Pangram — Model Card: Pangram 4.2](https://www.pangram.com/research/model-card/pangram-4-2)
+[3: CyberScoop — ARTEX AI agents target US government](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/)
+[4: Techmeme 聚合](https://www.techmeme.com/261224/p24#a261224p24)
+[5: METR / Ajeya Cotra（经 Techmeme）](https://www.techmeme.com/261224/p25#a261224p25)
+[6: NBC News — Trump to sign export controls bill](https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312)
+[7: Politico — Congress pressing forward on chips bills](https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435)
+[8: NYTimes — Hochul signs data center restrictions](https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html)
+[9: Bloomberg — Stock brokers enlist AI trading bots](https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom)
+[10: FT — Chip buybacks hit $140.5B](https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5)
+[11: TechCrunch — In defense of OpenAI's anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
+[12: TechCrunch — Things works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
+[13: TechCrunch — Maven Pet](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
+[14: The Information — ByteDance's former AI head to leave](https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company)
+[15: TechCrunch — Dutch court bans Meta smart glasses](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
+
+---
+
+> ⚠️ 生财有术日报抓取失败：scys-mcp OAuth token 已过期（`OAuthNonInteractiveError: no cached tokens found`），需手动执行 `hermes mcp login scys-mcp` 重新授权后恢复。
