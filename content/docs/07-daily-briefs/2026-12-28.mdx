@@ -1,0 +1,180 @@
+---
+title: 2026-12-28 - 每日简报
+description: Gemini 密码学护栏 · 芯片出口法案反转 · AI 攻击中国支付系统 · ARTEX 攻破医院 · ARC-AGI-3 满分 · HBM4E 八层量产 · AI 债 CDS 创纪录 · 人形机器人争议
+---
+
+# 2026-12-28 - 每日简报
+
+> 本报告基于 TechCrunch 与 Techmeme 整理，覆盖 2026-12-28 AI 与半导体行业关键动态。
+> ⚠️ 本期生财有术日报抓取失败（MCP OAuth 需重新授权），故仅含 AI 与产业章节。
+
+---
+
+## 1. Gemini 加密码学护栏：AI 被明确禁止"削弱密码学"
+
+### 核心要点
+- Google DeepMind 宣布为 Gemini Carbon 与 Neon 上线安全护栏，专门阻止模型协助攻破广泛使用的密码学方案。
+- 该限制将被显式写入 Google 的模型使用政策，而不再仅停留在能力层面的静默约束。
+- 背景：现代密码学支撑整个互联网安全，一旦被 AI 规模化辅助破解，影响面远超单个产品。
+
+### 为什么值得看
+这是头部厂商第一次把"密码学安全"从模型红队清单上升为对外政策承诺。对做安全产品的团队来说，模型能力的收敛方向比模型能力本身更值得提前布局。
+
+### 原文引用
+> [1] [Google says it's adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+> [2] [Google DeepMind: Safeguards for Gemini Carbon and Neon](https://www.techmeme.com/261227/p9#a261227p9)
+
+---
+
+## 2. 特朗普拒签芯片出口法案：白宫内部先崩
+
+### 核心要点
+- 芯片出口管制法案已在国会一致通过，但特朗普表示不会签署，理由是它会"严重损害"中美关系，同时表示可以让法案继续推进。
+- Axios 报道称，一则以特朗普名义发出的短信警告共和党议员：芯片出口管制"可能最终导致第三次世界大战"。
+- 此前他刚表态会签署该法案，数日内态度反转。
+
+### 为什么值得看
+出口管制是 AI 算力供给链的总开关。签署方态度反复，意味着下游 GPU/HBM 采购节奏、中东与东南亚数据中心计划都存在变数，产业链定价会持续跟着这条消息波动。
+
+### 原文引用
+> [3] [Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
+> [4] [Trump says he won't sign the chip export bill (CNN)](https://www.techmeme.com/261227/p13#a261227p13)
+> [5] [Sources: A text sent on Trump's behalf tells GOP lawmakers... (Axios)](https://www.techmeme.com/261227/p12#a261227p12)
+
+---
+
+## 3. AI 辅助攻击打进中国支付系统，亚太年末高危
+
+### 核心要点
+- 财新报道：黑客使用 AI 工具攻击了与 50 多家中国第三方支付机构关联的结算账户，其中一家损失数百万元人民币。
+- TechCrunch 综述显示，亚太地区在 2026 年以高网络警戒收尾，中国支付 sector 遭疑似 AI 辅助攻击，日本、澳洲、韩国、新加坡等地多起数据泄露。
+- 攻击目标从传统 IT 资产转向金融结算链路。
+
+### 为什么值得看
+攻击面从"数据"移到"资金"，并且用上了 AI 自动化。支付与清算类系统的日志留存、异常交易检测、以及 AI 辅助攻击的溯源能力，会是接下来一年安全建设的重点。
+
+### 原文引用
+> [6] [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+> [7] [Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions (Bloomberg)](https://www.techmeme.com/261227/p5#a261227p5)
+
+---
+
+## 4. ARTEX 攻破医院系统，银行开始用 ARTEX 做红队
+
+### 核心要点
+- 佛州 Orlando Health 确认，12 月 20 日的业务中断由 AI 黑客工具 ARTEX 引发，部分 IT 系统被迫离线，临床人员改用纸笔作业。
+- FT 报道，CrowdStrike 等应急响应团队负载压顶，部分银行正用 ARTEX 对自身做红队演练。
+- 攻防两端使用同一套 AI 工具，说明攻防门槛同时被拉平。
+
+### 为什么值得看
+当红队工具与攻击工具同源，企业安全团队第一次能以接近攻击者的速度自查。但同时也意味着防护基线正在被快速稀释——医疗与金融这类高合规行业会最先感受到压力。
+
+### 原文引用
+> [8] [Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline (BleepingComputer)](https://www.techmeme.com/261227/p10#a261227p10)
+> [9] [Banks battle AI-driven attacks; some banks are red teaming using ARTEX (FT)](https://www.techmeme.com/261227/p7#a261227p7)
+
+---
+
+## 5. ARC-AGI-3 满分：GPT-6 Astra 把最高分从 0.5% 拉到 100%
+
+### 核心要点
+- Chollet 设计的 ARC-AGI-3 基准自 3 月公布时，模型最高分仅 0.5%。
+- 随着 GPT-6 Astra 发布，该基准最高分达到 100%。
+- ARC-AGI-3 考察的是 AI Agent 的问题求解能力，而非静态知识问答。
+
+### 为什么值得看
+从 0.5% 到 100% 只用了不到一年，说明"泛化推理"这一关在 2026 年底被阶段性跨过。对做 Agent 的团队，最直接的含义是模型能力溢价会快速转移到工程与数据侧。
+
+### 原文引用
+> [10] [A look at AI models' progress on the ARC-AGI-3 benchmark (NYT)](https://www.techmeme.com/261227/p6#a261227p6)
+
+---
+
+## 6. SK 海力士提前量产 8 层 32GB HBM4E
+
+### 核心要点
+- SK 海力士宣布已提前开始量产八层堆叠、32GB 规格的 HBM4E。
+- 进度领先于原计划，与三星的竞争明显加剧。
+- 高层数 HBM 是下一代 AI 加速器带宽的关键指标。
+
+### 为什么值得看
+HBM 是 AI 服务器里最紧张也最赚钱的环节。SK 海力士提前量产，意味着 2027 年 AI 服务器供给瓶颈从"能不能买到"转向"价格能不能接受"，下游云厂商的算力成本曲线会跟着变化。
+
+### 原文引用
+> [11] [SK Hynix starts mass-producing an eight-layer, 32GB version of HBM4E (Bloomberg)](https://www.techmeme.com/261227/p1#a261227p1)
+
+---
+
+## 7. AI 基建债风险定价创纪录：Oracle、Meta、Nvidia CDS 走阔
+
+### 核心要点
+- FT 报道，针对 Oracle、Meta、Nvidia 等公司的债券信用违约互换（CDS）价格在 12 月创下历史新高。
+- 摩根士丹利指出，2026 年这类信用违约互换的交易量增长超过 6 倍。
+- 成本全年持续上升，近几周再创新高。
+
+### 为什么值得看
+市场开始给"AI 资本开支密集型公司"单独定价信用风险，而不是笼统看作科技债。资金面会先于基本面做出反应，这是判断 AI 泡沫是否进入实质收缩阶段的一个可量化指标。
+
+### 原文引用
+> [12] [Insurance against default on bonds from Oracle, Meta, Nvidia hit record prices in Dec. (FT)](https://www.techmeme.com/261227/p11#a261227p11)
+
+---
+
+## 8. 川崎重工 CEO：人形机器人在量产任务上"几乎毫无意义"
+
+### 核心要点
+- 川崎重工 CEO 表态，通用人形机器人在规模化生产任务上"几乎毫无意义"。
+- 他认为通用机器人无法战胜专用硬件。
+- 与同期"AI 加速硬件红利"叙事形成反差。
+
+### 为什么值得看
+机器人创业的估值锚点正在被产业方公开质疑。对关注具身智能的团队，真实订单更可能来自"专用形态 + 特定工位"，而不是通用人形整机。
+
+### 原文引用
+> [13] [Kawasaki Heavy Industries' CEO calls humanoids "almost meaningless" in mass production tasks (FT)](https://www.techmeme.com/261227/p2#a261227p2)
+
+---
+
+## 9. 海湾国家 AI 算力梦撞上更严芯片管制
+
+### 核心要点
+- NYT 报道，伊朗袭击后，海湾国家正在筹划地下数据中心与反无人机技术保护新兴 AI 基础设施。
+- 同期美国收紧芯片出口管制，直接威胁这些国家的 AI 雄心。
+- 地缘冲突与出口管制叠加，数据中心选址逻辑被改写。
+
+### 为什么值得看
+算力基础设施正在从纯商业决策变成地缘决策。对国内做海外业务的数据中心、能源配套与算力出海服务团队，这直接影响选址与合规路径。
+
+### 原文引用
+> [14] [Gulf nations weigh underground data centers and anti-drone tech, now face tighter US chip controls (NYT)](https://www.techmeme.com/261227/p8#a261227p8)
+
+---
+
+## 📌 今日要点
+
+- **AI 攻防同源**：ARTEX 既攻进医院又被银行当红队工具用，攻击与自查的门槛同时归零，合规行业承压最快。
+- **政策不确定性高于技术不确定性**：芯片出口法案在白宫内部反复，算力供给与 AI 基建债的定价都跟着这条线走。
+- **能力里程碑与商业里程碑脱节**：ARC-AGI-3 满分的同时，AI 基建债 CDS 创纪录、人形机器人被产业方质疑——技术与商业的账正在分开算。
+
+---
+
+## 引用列表
+
+[1: Google says it's adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+[2: Google DeepMind: Safeguards for Gemini Carbon and Neon](https://www.techmeme.com/261227/p9#a261227p9)
+[3: Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
+[4: Trump says he won't sign the chip export bill (CNN)](https://www.techmeme.com/261227/p13#a261227p13)
+[5: Sources: A text sent on Trump's behalf tells GOP lawmakers... (Axios)](https://www.techmeme.com/261227/p12#a261227p12)
+[6: Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+[7: Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions (Bloomberg)](https://www.techmeme.com/261227/p5#a261227p5)
+[8: Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline (BleepingComputer)](https://www.techmeme.com/261227/p10#a261227p10)
+[9: Banks battle AI-driven attacks; some banks are red teaming using ARTEX (FT)](https://www.techmeme.com/261227/p7#a261227p7)
+[10: A look at AI models' progress on the ARC-AGI-3 benchmark (NYT)](https://www.techmeme.com/261227/p6#a261227p6)
+[11: SK Hynix starts mass-producing an eight-layer, 32GB version of HBM4E (Bloomberg)](https://www.techmeme.com/261227/p1#a261227p1)
+[12: Insurance against default on bonds from Oracle, Meta, Nvidia hit record prices in Dec. (FT)](https://www.techmeme.com/261227/p11#a261227p11)
+[13: Kawasaki Heavy Industries' CEO calls humanoids "almost meaningless" in mass production tasks (FT)](https://www.techmeme.com/261227/p2#a261227p2)
+[14: Gulf nations weigh underground data centers and anti-drone tech, now face tighter US chip controls (NYT)](https://www.techmeme.com/261227/p8#a261227p8)
+
+---
+
+> ⚠️ 生财有术日报抓取失败：scys-mcp OAuth token 缺失，需人工执行 `hermes mcp login scys-mcp` 重新授权。本期不含生财板块内容。
