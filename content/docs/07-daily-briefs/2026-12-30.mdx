@@ -1,0 +1,160 @@
+---
+title: 2026-12-30 - 每日简报
+description: 国产GPU · 模型代码泄露 · AI监管听证 · 算力成本曲线 · 人形机器人
+---
+
+# 2026-12-30 - 每日简报
+
+> 本报告基于 TechCrunch + Techmeme 整理，覆盖 2026-12-30 AI 行业关键动态。
+> 生财有术日报本次抓取失败（scys-mcp OAuth 需重新授权），故本篇仅含 AI 板块。
+
+---
+
+## 1. 国产 GPU 新旗舰：Moore Threads S180，96GB VRAM 正面叫板 RTX 5080
+
+### 核心要点
+- 摩尔线程发布 S180，定位游戏与本地 AI 推理，宣称 96GB 显存——目前消费级 GPU 中的最大容量
+- 性能宣称对标 RTX 5080 级，但**价格与上市时间均未公布**
+- TechCrunch 同日盘点 Nvidia 2023 年以来最大 AI 创业投资，已投资超过 100 家 AI 初创
+
+### 为什么值得看
+96GB 显存意味着本地跑 70B 级模型、乃至多模态大模型的推理门槛进一步下移；英伟达之外的第二供给源正在把「显存即生产力」的竞争拉回到硬件层。
+
+### 原文引用
+> [1] Moore Threads S180（Techmeme / Tom's Hardware）https://www.techmeme.com/261229/p21
+> [2] Nvidia's biggest startup bets since 2023（TechCrunch）https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+
+---
+
+## 2. 模型代码被盗：Gemini 4 Carbon / Hydrogen 源码泄露，FBI 介入
+
+### 核心要点
+- 攻击者窃取 Google 两个已公开模型的代码：Gemini 4 Hydrogen 与 Gemini 4 Carbon
+- 知情人士称这两个模型**难以从被窃副本重建**，Google 正与 FBI 协作调查
+- Google 称入侵发生在圣诞期间的云测试环境，**目前无迹象表明模型被篡改或用户/训练数据被越权访问**
+- 路透社称这是**首个公开的、头部 AI 公司代码窃取事件**
+
+### 为什么值得看
+「模型权重可被复制、训练代码才是真正护城河」——一旦推理栈代码外泄，竞品复现成本骤降，这会改变开源模型的能力追赶曲线。
+
+### 原文引用
+> [3] Google 与 FBI 调查模型代码失窃（Techmeme / FT）https://www.techmeme.com/261229/p22
+> [4] 首个公开的头部 AI 代码窃取事件（Techmeme / Reuters）https://www.techmeme.com/261229/p15
+
+---
+
+## 3. 研究突破：匿名研究者用 AI 协助证明 Langlands 计划的一部分
+
+### 核心要点
+- 匿名 GitHub 用户发布声称由 AI 协助完成的 Langlands 计划部分证明，代码量达 **1800 万行**
+- 该证明试图统一数学界的「grand unified theory」
+- 目前独立审查进行中，**尚未发现错误**
+
+### 为什么值得看
+数学证明是 AI 能力最严苛的试金石——这里没有模糊的「看起来对」，要么通过形式化验证要么被推翻。审查结果一旦公布，将是 2027 年 AI 能力讨论的重要锚点。
+
+### 原文引用
+> [5] AI 辅助证明 Langlands 计划（Techmeme / Scientific American）https://www.techmeme.com/261229/p16
+
+---
+
+## 4. 政策监管：美国国会五大科技 CEO 2 月 9 日就 AI 安全作证
+
+### 核心要点
+- 众议院能源与商务委员会确认：Dario Amodei、Sam Altman、Sundar Pichai、Mark Zuckerberg、Elon Musk 均同意出席
+- 这是新一届民主党主导众议院下的**首场重大 AI 听证**
+- 背景是行业对 AI 安全与就业冲击的焦虑持续升温
+
+### 为什么值得看
+从「模型安全护栏」转向「平台责任听证」的监管路径正在确立，对应到国内，意味着合规成本与内容溯源要求会同步抬高。
+
+### 原文引用
+> [6] 五大 CEO 同意 2 月 9 日作证（Techmeme / NYT）https://www.techmeme.com/261229/p8
+
+---
+
+## 5. 芯片暗道曝光：Megaspeed 成为 AI 芯片输华通道
+
+### 核心要点
+- NYT 披露 Alice Huang 如何将 Megaspeed 打造为 AI 芯片流向中国、以及英伟达东南亚最大客户的通道
+- 报道点名黄仁勋在其中的助力角色
+- TechCrunch 同期报道：新加坡已就约 **1.62 亿美元**含英伟达芯片服务器的非法转移对 Megaspeed 提起刑事指控，2 月底出庭
+
+### 为什么值得看
+出口管制失效点被具体点名，意味着下一轮管制可能从「芯片型号」转向「下游实体与分销链路」，供应链尽调与最终用户核查会成为刚需。
+
+### 原文引用
+> [7] Megaspeed 芯片通道调查（Techmeme / NYT）https://www.techmeme.com/261229/p17
+> [8] 新加坡刑事指控（TechCrunch）https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
+
+---
+
+## 6. 隐私红线：Anthropic 下线 Claude Desktop 隐藏追踪模块
+
+### 核心要点
+- Anthropic 承认 Claude Desktop 的指纹识别模块 **Umber Finch 于 12 月 15–27 日运行**，采集设备 ID、VPN 使用等数据，现已删除
+- 这是 2026 年 Anthropic 因反弹而撤下的**第二个未公开追踪器**；7 月该公司还曾移除用于识别中国用户的工具
+- Anthropic 工程师 Addy Osmani 公开致歉，称代码「比需要的范围更宽」，承诺加强发布前审查
+
+### 为什么值得看
+Agent/桌面端成为新的数据采集面。企业侧必须把「客户端遥测」纳入安全评审清单，否则合规风险在客户端而非服务端。
+
+### 原文引用
+> [9] Umber Finch 数据删除（Techmeme / CyberInsider）https://www.techmeme.com/261229/p11
+> [10] Anthropic 官方致歉（Techmeme / Addy Osmani）https://www.techmeme.com/261229/p9
+
+---
+
+## 7. 成本曲线：2027 年 AI 推理更便宜，训练与建设更贵
+
+### 核心要点
+- TechCrunch 汇总投资人与创始人判断：2027 年 **智能使用成本下降**，但**基础设施建设成本上升**
+- 数据中心与 AI 算力投资继续挤占资本；开源模型进一步压低前沿实验室的定价权
+- 另一篇分析指出：AI 尚未带来就业末日，但正在挤压初级程序员岗位，同时推高网络安全的防御性人力需求
+
+### 为什么值得看
+「用便宜、造贵」意味着价值从模型层向应用层与算力供给层迁移：谁能低成本调用、谁有资本建池子，决定 2027 年格局。
+
+### 原文引用
+> [11] AI will get cheaper to use, and pricier to build, in 2027（TechCrunch）https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
+> [12] AI's gift to workers in 2027 could be more security holes to patch（TechCrunch）https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
+
+---
+
+## 8. 行业动向：小鹏判断人形机器人利润将超过汽车
+
+### 核心要点
+- 小鹏创始人何小鹏对 TechCrunch 表示：预计 **3–4 年内**公司人形机器人业务的利润将超过汽车业务
+- 同期 TechCrunch 盘点 OpenAI / Anthropic 扩张新市场后的五条 AI 创业教训，指向「巨头下场即路线图」
+
+### 为什么值得看
+当车企把机器人的利润预期定在汽车之上，说明具身智能已从概念期进入量产与成本核算阶段，供应链（执行器、丝杠、灵巧手、电池）进入订单可见期。
+
+### 原文引用
+> [13] XPeng CEO：人形机器人利润或超汽车（TechCrunch）https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
+> [14] When OpenAI ships your roadmap（TechCrunch）https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
+
+---
+
+## 引用列表
+
+[1: Moore Threads S180](https://www.techmeme.com/261229/p21)
+[2: Nvidia's biggest startup bets since 2023](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)
+[3: Google 与 FBI 调查模型代码失窃](https://www.techmeme.com/261229/p22)
+[4: 首个公开的头部 AI 代码窃取事件](https://www.techmeme.com/261229/p15)
+[5: AI 辅助证明 Langlands 计划](https://www.techmeme.com/261229/p16)
+[6: 五大 CEO 同意 2 月 9 日作证](https://www.techmeme.com/261229/p8)
+[7: Megaspeed 芯片通道调查](https://www.techmeme.com/261229/p17)
+[8: 新加坡刑事指控](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)
+[9: Umber Finch 数据删除](https://www.techmeme.com/261229/p11)
+[10: Anthropic 官方致歉](https://www.techmeme.com/261229/p9)
+[11: AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)
+[12: AI's gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
+[13: XPeng CEO：人形机器人利润或超汽车](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+[14: When OpenAI ships your roadmap](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
+
+---
+
+## 💰 生财有术日报
+
+> ⚠️ 本次抓取失败：scys-mcp OAuth 授权已失效（`no cached tokens found`），需手动执行 `hermes mcp login scys-mcp` 重新授权。本篇不包含生财板块内容。
