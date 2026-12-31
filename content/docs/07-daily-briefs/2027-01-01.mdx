@@ -1,0 +1,109 @@
+---
+title: 2027-01-01 - 每日简报
+description: Grok 5 beta 定价与榜单 · River-1-Base 开源权重模型 · Codex 隐私 bug · 轨道数据中心与电力长约 · 2026 独角兽盘点
+---
+
+# 2027-01-01 - 每日简报
+
+> 本报告基于 TechCrunch + Techmeme 整理，覆盖 2027-01-01 AI 行业关键动态。
+
+---
+
+## 1. Grok 5 beta 上线：$2/$6 每百万 token，前沿梯队差距收窄
+
+### 核心要点
+- SpaceXSI 发布 Grok 5 beta，面向编程、工程与知识工作场景，官方称在部分 Tesla / SpaceX 工程基准上超过所有公开模型。
+- 定价为 $2 / 百万输入 token、$6 / 百万输出 token，beta 期间五折；首批面向 Ultra 订阅者与受邀测试者开放。
+- Artificial Analysis 智能指数排名：Grok 5 第四，落后 Claude Opus 5.6、Fable 5.2、GPT-6.3 Astra，略胜 Gemini 4 Neon。
+
+### 为什么值得看
+闭源前沿模型的性能优势已被压进一个版本周期内。当"第四名"与"第一名"只差一个版本时，模型层的定价权会快速转移，差异化重新回到工程、场景与分发。
+
+### 原文引用
+> [1] [Grok 5 beta is available for Ultra subscribers and invited testers](https://www.techmeme.com/261231/p21#a261231p21)
+> [2] [Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index](https://artificialanalysis.ai/articles/grok-5)
+
+---
+
+## 2. River AI 开源 River-1-Base：2.66T 总参、52.8B 激活、1M 上下文
+
+### 核心要点
+- xAI 联合创始人 Igor Babuschkin 的新公司 River AI 发布开放权重模型 River-1-Base。
+- 参数规模 2.66T 总参数 / 52.8B 激活参数，100 万 token 上下文窗口，主打开源预训练在效率上超越前沿闭源路线。
+
+### 为什么值得看
+"超大 MoE + 超长上下文"正在成为开源阵营的默认配置。对做私有化部署、长文档/长代码库场景的团队，这提供了除第一梯队 API 之外的可控备选。
+
+### 原文引用
+> [3] [River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters](https://river.ai/river-1-base)
+
+---
+
+## 3. 隐私警报：Codex / ChatGPT Mac 端在关闭开关时仍上传本地代码
+
+### 核心要点
+- OpenAI 承认 6 月的一个 bug 导致 Codex 应用即使关闭训练与分析开关，仍把本地代码改动发送到服务器。
+- 安全公司 Mooth 进一步指出，ChatGPT Mac 应用会发送 Git 仓库中未提交的代码与未跟踪文件。
+- OpenAI 已停用相关功能。
+
+### 为什么值得看
+这是典型的"开关合规 ≠ 数据不出端"。企业代码资产外泄的信任成本远高于一次 API 费用，用 AI 编码工具的团队应立即检查版本控制状态与上传日志。
+
+### 原文引用
+> [4] [OpenAI says a bug from June caused the Codex app to send local code changes to its servers](https://www.techmeme.com/261231/p16#a261231p16)
+> [5] [ChatGPT's Mac app sent OpenAI uncommitted code and untracked files](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+
+---
+
+## 4. 基建与监管：轨道数据中心获批，电力长约成为新壁垒
+
+### 核心要点
+- FCC 批准 Nvidia 支持的 Starcloud 部署最多 8.8 万颗轨道数据中心卫星；此前 11 月已批准 SpaceX 最多 100 万颗。
+- Xcel Energy 签署 20 年供电长约，为某超大规模数据中心投资约 80 亿美元，规划新增发电约 4.4GW。
+- 另：美国政府取得司法令，拟收购 AI 空中交通工具商 ASI 最多 10% 股权（该公司 6 月中标 FAA 8.75 亿美元合同，9 月估值 30 亿美元）。
+
+### 为什么值得看
+AI 竞争的瓶颈正从算力芯片外溢到电力、轨道频谱与国家安全审查。拥有"合规资源 + 长周期能源合同"的公司，会比纯模型公司更有议价权。
+
+### 原文引用
+> [6] [FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers](https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers)
+> [7] [Xcel Energy signs 20-year deal to power a hyperscaler's data center](https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/)
+
+---
+
+## 5. 研究与产业：AI 产出"陌生数学"，2026 诞生近 190 家独角兽
+
+### 核心要点
+- TechCrunch 报道 AI 正自主提出新想法，包括一类专家也感到奇异的新数学体系。
+- 2026 年 AI 引爆投资热潮，全年新增近 190 家独角兽，平均每月都有公司达到十亿美元估值。
+- 安全侧同期告警：Datadog 承认本周初系统被攻破、泄露 API 密钥；37signals 内部密钥误公开超一年，影响约 7.6 万账户。
+
+### 为什么值得看
+"AI 做研究"从概念走到可报道的成果，叠加独角兽潮，2027 年的资本会继续往"有 AI 杠杆的实体产业"流。但同期连续的数据泄露事件提醒：安全投入若不跟上，等于把攻击面一起放大。
+
+### 原文引用
+> [8] [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+> [9] [Nearly 190 new unicorns were minted in 2026](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)
+> [10] [Hackers breached a Datadog system and accessed API keys](https://www.techmeme.com/261231/p13#a261231p13)
+
+---
+
+## 💰 生财有术日报
+
+> ⚠️ 今日生财有术日报抓取失败：scys-mcp 的 OAuth 授权已失效（非交互环境无缓存 token），生财板块整体省略，未包含任何推测内容。
+> 修复方式：在交互式终端执行 `hermes mcp login scys-mcp` 重新授权。
+
+---
+
+## 引用列表
+
+[1: Grok 5 beta is available for Ultra subscribers and invited testers](https://www.techmeme.com/261231/p21#a261231p21)
+[2: Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index](https://artificialanalysis.ai/articles/grok-5)
+[3: River AI releases River-1-Base](https://river.ai/river-1-base)
+[4: OpenAI says a bug from June caused the Codex app to send local code changes to its servers](https://www.techmeme.com/261231/p16#a261231p16)
+[5: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+[6: FCC authorizes Nvidia-backed Starcloud orbital data centers](https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers)
+[7: Xcel Energy signs 20-year data center power deal](https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/)
+[8: AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+[9: Nearly 190 new unicorns were minted in 2026](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)
+[10: Hackers breached a Datadog system and accessed API keys](https://www.techmeme.com/261231/p13#a261231p13)
